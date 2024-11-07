@@ -15,5 +15,7 @@
 
 # Логика списка ингредиентов
 К каждому Рецепту прилагается список ингредиентов в формате: chicken/beef,  soy sauce/fish sauce, tomato, green beans
+
 Элементы списка, разделенные запятым - это IngredientAlternatives
+
 Элементы IngredientAlternatives, разделенные / или одиночные - это Ingredient
