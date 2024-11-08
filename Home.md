@@ -21,8 +21,13 @@
 Элементы IngredientAlternatives, разделенные / или одиночные - это Ingredient
 
 # Перенос базы данных
+
 на сервере:
+
 pg_dump -U postgres -d iamthaichef > iamthaichef.sql -W -h localhost
+
 локально:
+
 удалить старую базу, создать пустую
+
 psql -U postgres -d iamthaichef <iamthaichef.sql -h localhost
