@@ -31,3 +31,9 @@ pg_dump -U postgres -d iamthaichef > iamthaichef.sql -W -h localhost
 удалить старую базу, создать пустую
 
 psql -U postgres -d iamthaichef <iamthaichef.sql -h localhost
+
+#Слияние двух ингредиентов
+
+UPDATE public.tree_ingredientalternatives_ingredients SET ingredient_id=949 WHERE ingredient_id=788;
+
+DELETE FROM public.tree_ingredient WHERE id=788;
