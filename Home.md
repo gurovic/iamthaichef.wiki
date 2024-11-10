@@ -32,7 +32,7 @@ pg_dump -U postgres -d iamthaichef > iamthaichef.sql -W -h localhost
 
 psql -U postgres -d iamthaichef <iamthaichef.sql -h localhost
 
-#Слияние двух ингредиентов
+# Слияние двух ингредиентов
 
 UPDATE public.tree_ingredientalternatives_ingredients SET ingredient_id=949 WHERE ingredient_id=788;
 
