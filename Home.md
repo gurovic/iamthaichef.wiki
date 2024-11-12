@@ -37,3 +37,13 @@ psql -U postgres -d iamthaichef <iamthaichef.sql -h localhost
 UPDATE public.tree_ingredientalternatives_ingredients SET ingredient_id=949 WHERE ingredient_id=788;
 
 DELETE FROM public.tree_ingredient WHERE id=788;
+
+# Логика заливки рецептов из гуглодока
+
+/prepare-load
+
+проверяет все ингредиенты, и если их нет в таблице Alias, предлагает выбрать из имеющихся либо добавить, и добавляет Alias или Рецепты
+
+/load-data
+
+загружает подготовленное
