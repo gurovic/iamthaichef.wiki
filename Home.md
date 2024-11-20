@@ -28,7 +28,7 @@ pg_dump -U postgres -d iamthaichef > iamthaichef.sql -W -h localhost
 
 локально:
 
-удалить старую базу, создать пустую
+удалить старую базу, создать пустую (Drop database thaichef; Create database thaichef;)
 
 psql -U postgres -d iamthaichef <iamthaichef.sql -h localhost
 
